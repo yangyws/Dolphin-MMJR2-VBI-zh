@@ -1,3 +1,5 @@
+[繁體中文 (台灣)](README.md) | [English](README.en.md)
+
 # Dolphin MMJR2 - VBI Fork
 
 This is a personal fork of Dolphin MMJR2. Initially, the goal of this fork was to implement Sam Belliveau's VBI Skip speed hack into the MMJR2 codebase, but has since grown into a semi-actively maintained project. My primary focus is preserving the older MMJR2 user interface, which I find more intuitive and user-friendly, and support for fractional scaling while integrating features and fixes from the upstream Dolphin repository.
